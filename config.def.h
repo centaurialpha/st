@@ -11,7 +11,7 @@ static char *font2[] = {
 	"Symbols Nerd Font Mono:pixelsize=12:antialias=true:hinting=false",
 };
 
-static int borderpx = 2;
+static int borderpx = 1;
 
 /*
  * What program is execed by st depends of these precedence rules:
